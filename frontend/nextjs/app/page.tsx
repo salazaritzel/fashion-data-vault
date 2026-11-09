@@ -24,10 +24,10 @@ export default function Page() {
             </p>
           </div>
         <Methodology />
-        <CompaniesToWatch />
+        {/* <CompaniesToWatch />
         <Headlines />
         <ReadingRoom />
-        <Substack />
+        <Substack /> */}
         <hr className = "border-t border-gray-200 mx-6" />
         <PageFooter />
       </div>
